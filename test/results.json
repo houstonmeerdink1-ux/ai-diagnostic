@@ -1,0 +1,1497 @@
+[
+  {
+    "status": "ok",
+    "business": {
+      "businessName": "Midwest Garage Doors KC",
+      "industry": "Garage door installation & repair",
+      "description": "Residential and commercial garage door installation, repair, and maintenance across the KC metro."
+    },
+    "research": {
+      "standard_process": [
+        "Receive inbound inquiry via phone, web form, or referral",
+        "Capture customer details, address, and issue description",
+        "Schedule diagnostic or estimate appointment",
+        "Dispatch technician with route optimization",
+        "Perform on-site inspection and diagnosis",
+        "Provide quote and obtain customer approval",
+        "Order parts or confirm inventory availability",
+        "Complete installation, repair, or maintenance work",
+        "Test door operation and safety features",
+        "Collect payment and process invoice",
+        "Request review and schedule follow-up or maintenance reminder"
+      ],
+      "common_ai_tool_categories": [
+        "AI call answering and virtual receptionist",
+        "Scheduling and dispatch automation",
+        "CRM with lead management",
+        "Route optimization software",
+        "Automated quoting and estimate tools",
+        "Review generation and reputation management",
+        "SMS/email follow-up automation",
+        "Inventory and parts management",
+        "Marketing and lead-gen automation (Google/Local Services Ads)"
+      ],
+      "common_pain_points": [
+        "Missed calls and after-hours leads going to competitors",
+        "Inefficient routing and technician scheduling across metro",
+        "Inconsistent quoting and pricing between technicians",
+        "Parts availability delays causing repeat visits",
+        "Difficulty managing seasonal demand spikes (spring/storm season)",
+        "Manual follow-up leading to lost maintenance contracts",
+        "Generating and managing online reviews for local SEO",
+        "Tracking warranties and service history per customer",
+        "Emergency repair triage and prioritization"
+      ],
+      "industry_notes": "Garage door service is highly local and competitive with strong reliance on Google Local Services Ads and review reputation. Demand is partly weather-driven (storm damage, broken springs in cold snaps) and emergency-heavy, so fast response and 24/7 call capture directly impact revenue. Jobs split between high-margin installs and quick-turn repairs; capturing recurring maintenance contracts (springs, rollers, openers) improves lifetime value. Technician scheduling efficiency across a sprawling metro and accurate upfront quoting are key margin drivers. Safety compliance on spring/cable work and clear warranty documentation reduce liability and callbacks."
+    },
+    "scores": {
+      "functions": [
+        {
+          "function": "Call Answering & Lead Capture (24/7)",
+          "score": 9.5,
+          "rationale": "Owner explicitly named missed calls as the #1 problem and lost revenue source. A 5-truck operation losing after-hours and weekend calls to competitors on Google. An AI voice agent could answer every call 24/7, triage emergencies (broken springs, stuck cars), capture info/address/problem, and book directly into ServiceTitan. Highest pain, highest dollar impact, clear automation fit."
+        },
+        {
+          "function": "Lead Routing & Emergency Triage",
+          "score": 8,
+          "rationale": "Springs break during cold snaps and storms causing call surges; emergencies must be prioritized over scheduled installs. AI intake could classify urgency and flag same-day emergencies, easing the owner's constant juggling. High value but partly dependent on call answering being solved first."
+        },
+        {
+          "function": "Customer Follow-up & Recurring Revenue (maintenance/tune-ups/opener replacement)",
+          "score": 8,
+          "rationale": "Owner says recurring money is being left on the table — they never call people back about maintenance or aging openers. Automated, data-driven follow-up campaigns tied to job history in ServiceTitan/QuickBooks is high-margin recurring revenue with strong automation potential."
+        },
+        {
+          "function": "Review Request Automation",
+          "score": 7.5,
+          "rationale": "Reviews directly feed Google Local Services Ads, their primary lead channel, but the owner always forgets. Easy to automate via post-job triggers. High strategic value (fuels lead flow) but lower complexity and lower direct dollar urgency than call answering."
+        },
+        {
+          "function": "Standardized Quoting / Pricing Consistency",
+          "score": 6.5,
+          "rationale": "Techs quote differently (e.g., roller swaps), costing margin and confusing customers. A standardized price book/quoting assist in ServiceTitan would help, but this is more of a configuration/process fix than an AI opportunity, and less acute than missed calls."
+        },
+        {
+          "function": "Route Building & Dispatch Optimization",
+          "score": 6,
+          "rationale": "Owner manually builds routes at 6am with Google Maps, a real time-sink. ServiceTitan likely has underused dispatch/optimization features. Moderate value but more a tool-adoption issue than a net-new AI build."
+        },
+        {
+          "function": "Invoicing & Payment Collection",
+          "score": 4.5,
+          "rationale": "Invoicing in QuickBooks happens after the fact and the owner chases payments, but field payment is already collected on-site for most jobs. Lower pain and largely handled by existing tools."
+        },
+        {
+          "function": "Warranty & Compliance Documentation",
+          "score": 5.5,
+          "rationale": "Warranty tracking lives in spreadsheets and customer paperwork — a real liability risk on dangerous spring jobs. Important for risk reduction, but more about enforcing documentation workflow in ServiceTitan than a high-ROI AI play."
+        }
+      ],
+      "chosen": "Call Answering & Lead Capture (24/7)",
+      "chosen_rationale": "The owner named missed calls as his single biggest problem and most explicit wish: an AI agent that answers every call 24/7, captures customer info and the problem, triages emergencies, and books jobs without him or Sherry. It directly addresses confirmed lost revenue (after-hours/weekend calls going to competitors), relieves the owner's daily firefighting, and integrates cleanly with ServiceTitan and their Google Local Services Ads lead flow. It's the highest combination of pain, dollar impact, and automation feasibility — and it unlocks downstream wins like automated follow-up and review requests."
+    },
+    "diagnosis": {
+      "bottleneck": "Missed calls and zero after-hours lead capture: with five trucks busy, the main line rings out, after-hours rolls to voicemail or the owner's cell, and emergency callers (snapped springs, stuck cars) immediately dial the next garage door company on Google Local Services Ads. Compounded by no systematic maintenance follow-up or review requests, all handled by memory.",
+      "current_workflow": [
+        "Customer calls main line or fills out website form",
+        "If lines are busy or after-hours, call goes to voicemail or owner's cell — often missed",
+        "Sherry manually enters job details into ServiceTitan",
+        "Owner builds routes each morning by hand using Google Maps",
+        "Techs text owner from the field for parts and price checks (inconsistent pricing)",
+        "Tech diagnoses on-site, quotes, and completes repair from truck stock",
+        "Door tested for safety/balance, payment collected",
+        "Invoicing done after the fact in QuickBooks",
+        "Warranty tracked in a spreadsheet or left with customer paperwork",
+        "Owner manually (and inconsistently) requests Google reviews and never follows up on maintenance"
+      ],
+      "recommended_ai_categories": [
+        {
+          "category": "AI call answering / 24-7 virtual receptionist with booking",
+          "named_tools": [
+            "Avoca AI",
+            "Goodcall",
+            "Rosie",
+            "Smith.ai"
+          ],
+          "why": "Answers every call 24/7 including nights, weekends, and cold-snap surges, captures name/address/problem, triages emergencies (snapped spring with car trapped vs. routine tune-up), and books directly into the schedule. Avoca and Goodcall integrate with ServiceTitan so jobs land where Sherry already works. This directly stops the after-hours leak to competitors on Google LSA.",
+          "estimated_time_saved": "Recovers an estimated 10-20+ missed leads/week plus frees Sherry and owner from phone duty — 8-12 hours/week of staff time"
+        },
+        {
+          "category": "Automated follow-up & maintenance reminder automation",
+          "named_tools": [
+            "ServiceTitan Marketing Pro",
+            "Podium",
+            "Hatch"
+          ],
+          "why": "Owner admits maintenance, tune-ups, and opener replacements — recurring high-LTV revenue — never get followed up. Automated SMS/email sequences re-engage past customers for seasonal tune-ups and aging-opener upgrades, leveraging the service history already in ServiceTitan.",
+          "estimated_time_saved": "5-8 hours/week plus material recurring revenue from reactivated maintenance contracts"
+        },
+        {
+          "category": "Review generation & reputation management",
+          "named_tools": [
+            "Podium",
+            "NiceJob",
+            "Birdeye"
+          ],
+          "why": "Local garage door competition is won on Google reviews and LSA ranking. Automated post-job review requests triggered on invoice completion in ServiceTitan/QuickBooks remove the 'I always forget' problem and compound LSA lead flow.",
+          "estimated_time_saved": "2-3 hours/week and steady review volume improving local SEO"
+        },
+        {
+          "category": "Quoting standardization (flat-rate pricebook)",
+          "named_tools": [
+            "ServiceTitan Pricebook Pro",
+            "Profit Rhino"
+          ],
+          "why": "Techs price roller swaps and spring jobs differently, eroding margin and confusing customers. A digital flat-rate pricebook on tablets enforces consistent pricing and presents good/better/best options, reducing the field price-check texts to the owner.",
+          "estimated_time_saved": "3-5 hours/week of price-check interruptions plus recovered margin per job"
+        }
+      ],
+      "expected_impact": "Capturing after-hours and overflow emergency calls alone could recover double-digit jobs weekly during peak cold/storm seasons — the highest-urgency, highest-conversion calls. Combined with automated maintenance reactivation, consistent review flow strengthening LSA ranking, and standardized quoting protecting margin, the owner moves from working IN the business (6am route-building, all-day firefighting) toward working ON it, while staff stop chasing the phone.",
+      "engagement_pitch": "You told me the phones are the #1 thing — every missed call after 5pm or during a cold snap is a job handed to the next guy on Google. Let's start with one thing: an AI receptionist (Avoca or Goodcall) wired straight into your ServiceTitan so every call gets answered, triaged for emergencies, and booked 24/7 without you or Sherry. We'll prove the recovered-lead numbers in 30 days, then layer in automated maintenance follow-up and review requests so you stop leaving recurring money on the table. You're already paying for ServiceTitan and barely using half of it — we'll make the tools you own actually talk to each other.",
+      "urgency": "high"
+    },
+    "chosenFunction": "Call Answering & Lead Capture (24/7)"
+  },
+  {
+    "status": "ok",
+    "business": {
+      "businessName": "KC Lawn & Landscape",
+      "industry": "Lawn care & landscaping",
+      "description": "Weekly lawn maintenance, seasonal cleanups, and full landscaping services for residential KC homeowners."
+    },
+    "research": {
+      "standard_process": [
+        "Lead intake and inquiry capture",
+        "Initial site assessment and property measurement",
+        "Quote/estimate preparation and delivery",
+        "Customer approval and contract/agreement signing",
+        "Service scheduling and route planning",
+        "Crew dispatch and job assignment",
+        "On-site service execution (mowing, trimming, cleanup, landscaping)",
+        "Quality check and customer walkthrough",
+        "Invoicing and payment collection",
+        "Follow-up, recurring scheduling, and upselling seasonal services"
+      ],
+      "common_ai_tool_categories": [
+        "CRM and lead management software",
+        "AI-powered scheduling and route optimization",
+        "Automated quoting/estimation tools",
+        "Customer communication chatbots and SMS automation",
+        "Invoicing and payment processing platforms",
+        "Aerial/satellite property measurement tools",
+        "Marketing automation and review generation",
+        "Crew/field management mobile apps",
+        "Demand forecasting and seasonal planning analytics"
+      ],
+      "common_pain_points": [
+        "Weather-dependent scheduling and frequent rescheduling",
+        "Inefficient routing increasing fuel and labor costs",
+        "Seasonal demand spikes and staffing shortages",
+        "Manual quoting leading to inconsistent pricing",
+        "Late or missed customer payments",
+        "High customer churn and difficulty retaining recurring clients",
+        "Equipment maintenance and downtime",
+        "Communication gaps between office and field crews",
+        "Difficulty tracking job profitability",
+        "Acquiring reviews and managing online reputation"
+      ],
+      "industry_notes": "Lawn care and landscaping is highly seasonal in the Kansas City area, with peak demand from spring through fall and reduced activity in winter (potential to pivot to snow removal or cleanup services). Recurring weekly maintenance contracts provide stable cash flow but require tight route density to remain profitable. Residential-focused operators benefit heavily from local SEO, neighborhood word-of-mouth, and Google review reputation. Margins are sensitive to fuel, labor, and equipment costs, so route optimization and crew efficiency are key levers. Weather variability and the KC region's transitional climate (hot humid summers, cold winters, occasional storms) demand flexible scheduling and quick customer communication."
+    },
+    "scores": {
+      "functions": [
+        {
+          "function": "Scheduling & route optimization (weather-adaptive)",
+          "score": 9.2,
+          "rationale": "This is the owner's #1 pain, named explicitly and repeatedly. Weather disrupts routes weekly, forcing manual re-cramming and triggering customer 'where are you' texts. Route density directly impacts profitability (fuel, drive time). AI routing that re-optimizes when rain hits, factoring density and who's due, would save hours weekly and protect margins. Data already exists in Sheets; high-frequency, high-value problem with clear ROI."
+        },
+        {
+          "function": "Invoicing & accounts receivable / payment collection",
+          "score": 8,
+          "rationale": "Late payments at 60-90 days are a major cash-flow drain and the owner explicitly hates chasing money. Automated payment reminders, recurring billing for mow customers, and dunning sequences are well-suited to AI/automation and integrate with existing QuickBooks. High impact but somewhat more mechanical than routing; partly solvable with off-the-shelf tools."
+        },
+        {
+          "function": "Estimating & quoting",
+          "score": 6.5,
+          "rationale": "Owner wants to avoid driving to every property. AI could estimate lawn square footage from satellite/aerial imagery and auto-generate quotes for standard mow jobs. Strong time-saver for recurring residential work, but landscaping quotes need human design input. Solid opportunity, slightly lower frequency and accuracy risk than routing."
+        },
+        {
+          "function": "Customer communication & inquiry handling",
+          "score": 6,
+          "rationale": "Constant inbound texts/calls (where's the crew, scheduling) eat the owner's day. An AI assistant or automated status notifications could deflect 'where are you' messages, especially tied to routing changes. Meaningful relief but more of a downstream benefit of fixing scheduling first."
+        },
+        {
+          "function": "Crew staffing & labor management",
+          "score": 4,
+          "rationale": "Finding reliable seasonal crew is a real pain point, but it's primarily a hiring/retention and labor-market problem with limited AI leverage beyond basic scheduling/dispatch coordination. Lower automation fit and impact relative to other functions."
+        },
+        {
+          "function": "Marketing & lead generation",
+          "score": 3,
+          "rationale": "Business runs on word-of-mouth and Google reviews and isn't a stated pain; growth is actually constrained by route density, not lead volume. Low priority and low fit given current bottlenecks."
+        }
+      ],
+      "chosen": "Scheduling & route optimization (weather-adaptive)",
+      "chosen_rationale": "It's the owner's explicitly stated top priority ('hands down'), recurs every single week, and sits at the intersection of his biggest cost driver (route density/fuel) and his most disruptive variable (weather). Fixing it cascades into fewer 'where are you' customer texts and frees up his evenings spent manually planning. The data needed (customer list, locations, mow frequency) already lives in Google Sheets, and AI routing that dynamically re-sequences jobs when rain compresses the week delivers immediate, measurable hours-saved and margin protection. Invoicing automation is a strong second and could be bundled, but routing is the highest-leverage, highest-frequency lever to give him his life back."
+    },
+    "diagnosis": {
+      "bottleneck": "All scheduling, weather-adaptive routing, dispatch, and payment collection lives in the owner's head — spread across a notebook, Google Sheets, QuickBooks, and text messages. When rain compresses the week, manual rescheduling of three days of mows into two days creates customer-comms chaos, drive-time waste from poor route density, and the owner becomes the single point of failure for the entire back office.",
+      "current_workflow": [
+        "Lead arrives via website form or phone (often neighbor referral)",
+        "Owner drives to property, eyeballs square footage, quotes on-site or emails that night",
+        "Customer approves; recurring mow clients added to weekly route, landscaping jobs go back-and-forth on design/materials",
+        "Owner manually plans next-day routes each night using notebook + Google Sheets based on location, who's due, and weather radar",
+        "Crews receive their list each morning; owner loads trailers and dispatches",
+        "On-site mowing/trimming/cleanup execution; owner jumps on short-handed crews midday",
+        "Invoices sent manually at end of month via QuickBooks",
+        "Owner chases late payments (60-90 days out) via text"
+      ],
+      "recommended_ai_categories": [
+        {
+          "category": "Field service management with AI route optimization",
+          "named_tools": [
+            "Jobber",
+            "Yardbook",
+            "LawnPro",
+            "SingleOps"
+          ],
+          "why": "Jobber (which he already tried) plus its routing tools cluster recurring stops by geographic density and let him drag-and-drop reschedule when weather hits, instead of replanning from scratch in a notebook. Yardbook is free and lawn-care-specific if Jobber's cost was the sticking point. These consolidate the customer list, routes, crew dispatch, and invoicing he's juggling across three systems into one — removing the 'held together by me remembering stuff' risk.",
+          "estimated_time_saved": "8-12 hours/week of nightly route planning and morning dispatch"
+        },
+        {
+          "category": "Weather-adaptive scheduling automation",
+          "named_tools": [
+            "Jobber + Zapier",
+            "Make.com",
+            "OpenWeather API"
+          ],
+          "why": "A Zapier/Make automation tied to a weather forecast trigger can auto-flag at-risk mow days and bulk-shift affected stops to the next clear day, then fire the customer notifications automatically — eliminating the 5am radar scramble and the flood of 'where are you?' texts during rainy stretches.",
+          "estimated_time_saved": "3-5 hours/week during wet periods, plus reduced fuel from tighter weather-rerouted runs"
+        },
+        {
+          "category": "Automated payment collection & reminders",
+          "named_tools": [
+            "QuickBooks Payments",
+            "Jobber automatic payments",
+            "Bill.com"
+          ],
+          "why": "Card-on-file with auto-charge after each recurring mow plus automated SMS/email reminders at 7/30/60 days eliminates the manual end-of-month invoicing and the painful 90-day payment chasing he explicitly hates. Recurring clients should never need a manual invoice again.",
+          "estimated_time_saved": "4-6 hours/month invoicing + dramatically faster cash flow"
+        },
+        {
+          "category": "AI aerial property measurement & quoting",
+          "named_tools": [
+            "SiteRecon",
+            "GreenPal estimation",
+            "Aerial Measurement (DeepLawn)"
+          ],
+          "why": "DeepLawn/SiteRecon pull satellite imagery to auto-calculate lawn square footage and generate a quote without driving to every property — directly addressing his wish to 'not drive to every single property.' Best for the recurring residential mow quotes; landscaping design jobs still warrant a site visit.",
+          "estimated_time_saved": "5-8 hours/week in peak season eliminated drive-and-estimate time"
+        },
+        {
+          "category": "Customer communication SMS automation",
+          "named_tools": [
+            "Jobber client hub",
+            "Podium",
+            "Textline"
+          ],
+          "why": "Automated 'crew is on the way' texts and self-service rescheduling stop the inbound text barrage he fields all day. Podium also auto-requests Google reviews after service — critical for the referral/local-SEO-driven residential market he depends on.",
+          "estimated_time_saved": "3-4 hours/week of reactive texting, plus more reviews driving referrals"
+        }
+      ],
+      "expected_impact": "Consolidating onto one field-service platform with AI routing, weather automation, auto-pay, and aerial estimating could reclaim roughly 15-25 owner hours per week during peak season, cut fuel/drive-time waste through denser weather-adaptive routes, shrink receivables from 60-90 days toward auto-collection at point of service, and remove the owner-as-single-point-of-failure risk that currently caps how much the business can grow.",
+      "engagement_pitch": "You said it yourself — if something could just re-route when the weather blows up your schedule and remind people they owe you, you'd get hours of your life back every week. That's exactly what we'd build: one connected system (re-launching Jobber properly this time, wired to weather triggers and auto-pay) so routing, dispatch, and invoicing run without living in your head. Let's start with a 2-week pilot on your recurring mow routes — auto-pay and weather rescheduling first, since those hit your two biggest pains — and prove the time savings before touching anything else.",
+      "urgency": "high"
+    },
+    "chosenFunction": "Scheduling & route optimization (weather-adaptive)"
+  },
+  {
+    "status": "ok",
+    "business": {
+      "businessName": "Pinnacle Dental KC",
+      "industry": "Dental practice",
+      "description": "General and cosmetic dentistry for families in Overland Park, KS. Two dentists, one hygienist, front desk staff."
+    },
+    "research": {
+      "standard_process": [
+        "Patient calls or submits online request for appointment",
+        "Front desk verifies insurance eligibility and benefits",
+        "Appointment scheduled and entered into practice management system",
+        "Automated appointment reminders sent via text/email",
+        "Patient completes intake and medical history forms",
+        "Patient check-in and update of records at front desk",
+        "Clinical exam, cleaning, or procedure performed by hygienist/dentist",
+        "Treatment plan presented and patient consent obtained",
+        "Charting and clinical notes documented",
+        "Claim submitted to insurance and patient billed for balance",
+        "Post-visit follow-up and next appointment/recall scheduling",
+        "Payment processing and accounts reconciliation"
+      ],
+      "common_ai_tool_categories": [
+        "Dental practice management software (e.g., Dentrix, Open Dental, Eaglesoft)",
+        "AI-powered appointment scheduling and reminder systems",
+        "Insurance verification and claims automation tools",
+        "AI dental imaging and radiograph diagnostic assistants",
+        "Patient communication and recall/recare automation platforms",
+        "Voice-to-text clinical charting and documentation tools",
+        "Reputation management and review-request automation",
+        "Revenue cycle management and billing analytics"
+      ],
+      "common_pain_points": [
+        "No-shows and last-minute cancellations disrupting schedule",
+        "Time-consuming insurance verification and claim denials",
+        "Manual recall/recare follow-up for hygiene appointments",
+        "Front desk overwhelmed with calls and administrative tasks",
+        "Patient intake paperwork and incomplete medical histories",
+        "Coordinating schedules between two dentists and one hygienist",
+        "Treatment plan acceptance and case presentation conversion",
+        "Collecting outstanding patient balances",
+        "Maintaining online reputation and acquiring new patients"
+      ],
+      "industry_notes": "Dental practices operate under HIPAA, so any AI or automation tools handling patient data require BAAs and strong privacy safeguards. In a competitive market like Overland Park/KC metro, recall efficiency and new-patient acquisition are key growth levers. With limited clinical staff (two dentists, one hygienist), chairtime optimization and reducing no-shows directly impact revenue. Insurance mix (PPO vs. fee-for-service) heavily affects billing workflow complexity; cosmetic cases are often elective and require strong case-acceptance processes. Small practices benefit most from consolidated practice management platforms over fragmented point solutions."
+    },
+    "scores": {
+      "functions": [
+        {
+          "function": "Recall/Recare Patient Outreach",
+          "score": 9.5,
+          "rationale": "Owner-flagged as the #1 pain point and core revenue driver. Currently fully manual, falls to the bottom of the list when front desk is busy, and directly causes patient attrition in a saturated market. Automated, multi-channel recall campaigns triggered off Dentrix recall lists are a proven, high-ROI AI/automation use case with low workflow disruption."
+        },
+        {
+          "function": "Appointment Reminders & No-Show Reduction",
+          "score": 8.5,
+          "rationale": "No-shows are the single biggest revenue leak with only one hygienist and two dentists — every open chair is unrecoverable. AI-driven smart reminders, waitlist auto-fill, and confirmation sequences directly address this. Slightly lower than recall because some reminder capability already exists in Dentrix, so it's an enhancement rather than a net-new fix."
+        },
+        {
+          "function": "Insurance Eligibility Verification",
+          "score": 8,
+          "rationale": "Eats a huge chunk of every morning via manual portal logins and calls. Automated eligibility verification and benefit breakdowns are mature, integrable solutions that free staff time and reduce downstream denials. High value but more of an efficiency gain than a direct revenue protector."
+        },
+        {
+          "function": "Patient Balance Collection",
+          "score": 7,
+          "rationale": "Owner explicitly hates chasing small balances and sends statements multiple times. Automated estimate-at-checkout, text-to-pay, and payment plan reminders can recover revenue and reduce labor, but dollar amounts per case are small and it depends on accurate claims adjudication first."
+        },
+        {
+          "function": "Claims Submission & Denial Management",
+          "score": 6.5,
+          "rationale": "Denials and resubmissions create rework and slow cash flow. AI claim scrubbing reduces denials, but this is more complex to implement, deeply tied to Dentrix workflows, and the owner is wary of bolt-on systems."
+        },
+        {
+          "function": "New Patient Intake/Paperwork",
+          "score": 6,
+          "rationale": "Half of patients don't complete forms online, causing lobby delays. Digital intake with smart reminders is helpful for experience and front-desk efficiency, but it's a lower-stakes operational annoyance rather than a revenue-critical bottleneck."
+        },
+        {
+          "function": "Online Reviews & Reputation Management",
+          "score": 5.5,
+          "rationale": "Currently fully manual ('ask and hope'). Automated review requests post-visit would boost Google presence and new patient flow in a competitive market, but it's a growth lever rather than an urgent pain point the owner raised."
+        }
+      ],
+      "chosen": "Recall/Recare Patient Outreach",
+      "chosen_rationale": "The owner named this as 'the big one' twice — it's the practice's bread-and-butter revenue engine and the most exposed to competitive attrition in saturated Overland Park. It's currently 100% manual and unreliable because it depends on whoever's at the desk remembering. An automated recall system (pulling due-for-cleaning lists from Dentrix and running multi-touch text/email/voice outreach with self-scheduling) delivers the highest direct revenue impact with the least workflow disruption, frees front-desk staff for in-office patient care, and naturally pairs with no-show/waitlist automation to keep the single hygienist's chair full. It's a focused first project that respects the owner's reluctance to bolt on many disconnected systems."
+    },
+    "diagnosis": {
+      "bottleneck": "Recall/recare patient outreach depends entirely on manual effort by front desk staff who are already overwhelmed. With only one hygienist, every overdue patient who slips through the cracks in a saturated Overland Park market represents lost recurring revenue and likely a defection to a nearby competitor. The recall list 'always falls to the bottom of the list' when the desk is slammed, and it's compounded by no-shows leaving unrecoverable chairtime.",
+      "current_workflow": [
+        "Front desk manually reviews Dentrix recall report for patients due for hygiene visits",
+        "Whoever is at the desk that day remembers (or forgets) to work the list",
+        "Staff manually call or text overdue patients one at a time",
+        "Patient schedules six-month recall at checkout — if they don't, they fall onto the manual list",
+        "Basic Dentrix text/email reminders go out before booked appointments",
+        "No systematic re-engagement of patients who lapse or no-show"
+      ],
+      "recommended_ai_categories": [
+        {
+          "category": "Automated recall/recare and patient communication platform",
+          "named_tools": [
+            "RevenueWell",
+            "Weave",
+            "Solutionreach"
+          ],
+          "why": "These integrate directly with Dentrix (avoiding the 'five systems that don't talk' problem) and automatically pull the recall list, then run multi-touch text/email/voice campaigns to overdue patients without anyone remembering to do it. RevenueWell and Weave are both Dentrix-certified and sign BAAs for HIPAA compliance. They turn recall from a manual chore into an always-on system, and offer two-way texting so patients can book back from the message.",
+          "estimated_time_saved": "8-12 hours/week of front desk calling and list-scrubbing"
+        },
+        {
+          "category": "AI-driven no-show prevention and waitlist filling",
+          "named_tools": [
+            "Weave (smart scheduling + waitlist)",
+            "NexHealth"
+          ],
+          "why": "Automatically fills last-minute cancellations from a digital waitlist and uses confirmation/reminder cadences that reduce no-shows — directly protecting the single hygienist's chairtime, which the owner identified as the biggest revenue leak. NexHealth syncs bi-directionally with Dentrix for real-time online self-scheduling.",
+          "estimated_time_saved": "Recovers an estimated 3-6 chairtime slots/week otherwise lost to no-shows"
+        },
+        {
+          "category": "Insurance verification and claims automation",
+          "named_tools": [
+            "Vyne Trellis",
+            "Zuub",
+            "DentalXChange"
+          ],
+          "why": "Automates eligibility/benefits verification that currently eats 'a huge chunk of the morning' logging into portals, and reduces denials/resubmissions. Frees the team to focus on in-office patient care and recall outreach.",
+          "estimated_time_saved": "5-8 hours/week of morning verification work"
+        },
+        {
+          "category": "Automated patient balance collection",
+          "named_tools": [
+            "Weave Payments",
+            "RevenueWell (text-to-pay)",
+            "PracticeMojo"
+          ],
+          "why": "Sends automated text-to-pay statements and payment plans instead of mailing paper statements three times for an $80 balance, improving collection rates with far less staff chasing.",
+          "estimated_time_saved": "3-4 hours/week plus faster cash recovery"
+        }
+      ],
+      "expected_impact": "Converting recall from manual to automated should recover a meaningful share of lapsed hygiene patients and keep the single-hygienist schedule consistently full — the practice's stated 'bread and butter.' Combined with waitlist-driven no-show recovery, this directly translates to recaptured chairtime revenue every week, while freeing the front desk and the owner-dentist from after-hours administrative juggling.",
+      "engagement_pitch": "You told me recall and no-shows are real money walking out the door every week, and that you're hesitant to bolt on five disconnected systems. The good news: a single Dentrix-certified platform like RevenueWell or Weave can automate the recall outreach, fill cancellations from a waitlist, and even handle text-to-pay collections — all signing a BAA so you stay HIPAA-compliant. Let's start with a focused 30-day pilot on recall automation only, measure how many overdue patients we get back in the chair, then expand. You stay in the operatory; the system works the list.",
+      "urgency": "high"
+    },
+    "chosenFunction": "Recall/Recare Patient Outreach"
+  },
+  {
+    "status": "ok",
+    "business": {
+      "businessName": "Summit HVAC Solutions",
+      "industry": "HVAC installation & service",
+      "description": "Heating, cooling, and air quality services for homes and small commercial buildings in greater Kansas City."
+    },
+    "research": {
+      "standard_process": [
+        "Lead intake and inquiry capture (phone, web form, referral)",
+        "Initial qualification and service type identification",
+        "Appointment scheduling and dispatch coordination",
+        "On-site assessment or diagnostic",
+        "Quote/estimate preparation and presentation",
+        "Customer approval and financing options",
+        "Job scheduling and crew/equipment assignment",
+        "Installation or service execution",
+        "Quality inspection and customer walkthrough",
+        "Invoicing and payment collection",
+        "Follow-up, warranty registration, and maintenance plan enrollment",
+        "Ongoing preventive maintenance scheduling"
+      ],
+      "common_ai_tool_categories": [
+        "AI call answering and lead capture assistants",
+        "Scheduling and dispatch optimization software",
+        "CRM with automated follow-up and lead nurturing",
+        "Field service management platforms",
+        "Quote/estimate generation tools",
+        "Review generation and reputation management",
+        "Demand forecasting and inventory management",
+        "Chatbots for website lead qualification",
+        "Route optimization for technicians",
+        "Marketing automation and seasonal campaign tools"
+      ],
+      "common_pain_points": [
+        "Missed calls and slow lead response leading to lost jobs",
+        "Inefficient scheduling and technician routing",
+        "Seasonal demand spikes (summer cooling, winter heating) straining capacity",
+        "Recruiting and retaining skilled technicians",
+        "Inconsistent quote-to-close conversion",
+        "Manual paperwork and delayed invoicing",
+        "Low maintenance plan enrollment and recurring revenue",
+        "Inventory shortages or overstock of parts and units",
+        "Managing emergency vs. scheduled service balance",
+        "Tracking warranty obligations and follow-ups"
+      ],
+      "industry_notes": "HVAC is highly seasonal in the Kansas City region, with peak demand during summer heat and winter cold snaps, making capacity planning and dispatch efficiency critical. Emergency service calls require rapid response, so missed-call recovery and 24/7 intake have outsized revenue impact. Recurring maintenance agreements are a key driver of stable revenue and customer retention. Trust signals (reviews, licensing, financing options) heavily influence high-ticket installation decisions. Labor shortage of skilled technicians is an ongoing constraint, so tools that maximize each tech's billable productivity offer strong ROI. Mix of residential and small commercial work requires flexible quoting and scheduling workflows."
+    },
+    "scores": {
+      "functions": [
+        {
+          "function": "Call Answering & Lead Intake",
+          "score": 9.5,
+          "rationale": "The owner explicitly named missed calls as the #1 revenue leak — every unanswered summer call is a potential $300-$8,000 job walking to a competitor. AI voice agents can answer 24/7, qualify, and book directly into ServiceTitan, eliminating after-hours and peak-season voicemail losses. High dollar impact, clear pain, mature tooling. Main risk is older customers disliking a bot, which can be mitigated with natural voice + easy human handoff."
+        },
+        {
+          "function": "Quote & Maintenance Plan Follow-up",
+          "score": 9,
+          "rationale": "Owner flagged this as the second top priority and 'recurring revenue I'm leaving on the table.' Automated, multi-touch follow-up sequences for open quotes and maintenance plan enrollment are low-risk, low-cost, and directly recover deals that die in the gap between quote and close. Easy to layer on top of ServiceTitan + QuickBooks data."
+        },
+        {
+          "function": "Dispatch & Route Optimization",
+          "score": 7.5,
+          "rationale": "Techs drive inefficiently across the metro and dispatch is manual board-guessing. AI route optimization integrates with ServiceTitan and would reclaim billable hours and reduce fuel/time during peak season. Strong ROI but higher integration complexity and not the owner's stated top priority."
+        },
+        {
+          "function": "Capacity & Seasonal Demand Planning",
+          "score": 6,
+          "rationale": "Seasonality causes 3x summer surges and slow shoulder seasons that strain payroll. Predictive demand forecasting could improve staffing and balance emergency vs. scheduled work, but the core constraint is hiring trained techs — AI can inform but not solve labor scarcity. Valuable but secondary."
+        },
+        {
+          "function": "Inventory Management",
+          "score": 5,
+          "rationale": "Parts tracked in an inaccurate spreadsheet causes friction, but it wasn't named as a top pain and the impact is operational rather than revenue-critical. A better-integrated inventory system (not necessarily AI) would help, but lower priority."
+        },
+        {
+          "function": "Review & Reputation Management",
+          "score": 4.5,
+          "rationale": "Reviews are collected manually and inconsistently. Automated review requests would help lead generation over time but is a lower-stakes, longer-horizon win compared to the acute call and follow-up bottlenecks."
+        },
+        {
+          "function": "Back-office Admin & Payroll",
+          "score": 4,
+          "rationale": "Owner does invoicing, payroll, and warranty paperwork late at night — real burnout driver. Some automation possible, but ServiceTitan/QuickBooks already cover much of this and the workflows are fragmented; lower ROI than the front-end revenue captures."
+        }
+      ],
+      "chosen": "Call Answering & Lead Intake",
+      "chosen_rationale": "This is the highest-scoring opportunity and aligns directly with the owner's explicitly stated #1 problem: missed calls during peak demand cost thousands per occurrence and directly hand jobs to competitors. An AI answering agent that picks up 24/7, qualifies the caller, and books into ServiceTitan delivers immediate, measurable revenue recovery, relieves the owner and Sandra from being the bottleneck, and addresses the after-hours intake concern he raised. The chief risk — older customers disliking a robot — is manageable with a natural-sounding agent and seamless human handoff. Quote/maintenance follow-up is a strong close second and the two could be deployed together, but call intake captures the most immediate, highest-dollar leakage."
+    },
+    "diagnosis": {
+      "bottleneck": "Missed inbound calls (especially after-hours and during summer peak) and dropped follow-up on quotes and maintenance plans — both directly leak high-ticket revenue. The owner is the bottleneck himself, manually handling intake, dispatch, quoting, and books from 5:30am to 10pm with only Sandra and ServiceTitan as support.",
+      "current_workflow": [
+        "Customer calls in (often emergency AC failure); answered by owner/Sandra or sent to voicemail if busy",
+        "Manual qualification of service type and urgency",
+        "Scheduling and dispatch via ServiceTitan board plus owner texting techs to guess closest/available",
+        "On-site diagnostic or assessment by technician",
+        "Quote written on-site or emailed manually",
+        "Customer approval, then parts ordered (tracked in Excel)",
+        "Install/service scheduled and executed",
+        "Customer walkthrough and quality check",
+        "Invoicing through ServiceTitan + QuickBooks, done by owner in the evenings",
+        "Sporadic, manual follow-up for maintenance plan enrollment and quote-chasing that 'falls through the cracks'"
+      ],
+      "recommended_ai_categories": [
+        {
+          "category": "AI call answering & 24/7 lead capture",
+          "named_tools": [
+            "Avoca AI",
+            "Goodcall",
+            "Rosie",
+            "Numa"
+          ],
+          "why": "Avoca and Numa integrate directly with ServiceTitan and are purpose-built for HVAC — they answer every call (including 11pm emergencies), qualify the job, capture caller details, and book directly into the ServiceTitan schedule. Numa specifically handles missed-call text-back and overflow so no $8K install walks to a competitor. Addresses the owner's #1 stated pain and his concern about older customers: these can route to a human or send an instant text-back rather than forcing a 'robot' conversation.",
+          "estimated_time_saved": "Recovers an estimated 20-40% of currently-missed peak-season calls; saves the owner/Sandra 10-15 hrs/week of phone interruption and prevents nightly fire-fighting"
+        },
+        {
+          "category": "CRM follow-up & automated lead nurturing",
+          "named_tools": [
+            "ServiceTitan Marketing Pro",
+            "Hatch",
+            "Podium"
+          ],
+          "why": "Hatch automates quote-chasing with AI-driven text/email sequences ('still thinking it over?') and re-engages stalled estimates — directly recovering the deals lost between quote and close. ServiceTitan Marketing Pro automates maintenance-plan enrollment and renewal campaigns, capturing the recurring revenue the owner admits is left on the table. Both reduce reliance on the owner finding evening time to chase.",
+          "estimated_time_saved": "5-8 hrs/week of manual follow-up; estimated 10-20% lift in quote-to-close and meaningfully higher maintenance plan enrollment (recurring revenue)"
+        },
+        {
+          "category": "Dispatch & route optimization",
+          "named_tools": [
+            "ServiceTitan Dispatch Pro",
+            "Workiz",
+            "OptimoRoute"
+          ],
+          "why": "Dispatch Pro (native to their existing ServiceTitan) replaces the manual board-and-guess routing with AI that assigns the closest available tech and balances emergency vs. scheduled jobs automatically — critical given techs are 'driving across the metro inefficiently' and labor is the binding constraint. Maximizing each scarce tech's billable hours is the highest-ROI lever during a labor shortage.",
+          "estimated_time_saved": "Reclaims dispatch decision time each morning and adds 1-2 billable jobs per tech per day during peak through reduced windshield time"
+        },
+        {
+          "category": "Review generation & reputation management",
+          "named_tools": [
+            "Podium",
+            "Birdeye"
+          ],
+          "why": "Trust signals heavily influence high-ticket install decisions. Automated post-job review requests turn the hit-or-miss manual process into a reliable pipeline of Google reviews, improving close rates on the $8K+ installs that drive the business.",
+          "estimated_time_saved": "Largely passive; drives top-of-funnel install conversion"
+        }
+      ],
+      "expected_impact": "Capturing missed calls alone could recover tens of thousands in summer revenue, while automated follow-up converts stalled quotes and grows recurring maintenance income. Combined with native ServiceTitan dispatch optimization, the owner offloads after-hours intake and evening chasing — cutting his workday and stabilizing seasonal capacity by squeezing more billable work from a fixed tech roster.",
+      "engagement_pitch": "You told me the two things keeping you up are the phones and the follow-up — both are solvable now without hiring. We'd start with an AI answering layer (Avoca or Numa) that plugs into your existing ServiceTitan so no call goes to that 'joke' Google Voice backup again, with human/text-back routing so your older customers never feel they're talking to a robot. Then we'd turn on Hatch and ServiceTitan Marketing Pro to automatically chase every open quote and maintenance renewal. Phase two activates Dispatch Pro to kill the inefficient metro driving. Let's pilot the answering service for one summer month and measure recovered calls against the cost — that's your decision-maker.",
+      "urgency": "high"
+    },
+    "chosenFunction": "Call Answering & Lead Intake"
+  },
+  {
+    "status": "ok",
+    "business": {
+      "businessName": "Johnson County Painting Co.",
+      "industry": "Residential painting contractor",
+      "description": "Interior and exterior painting for homes in Johnson County, KS. 4-person crew, mostly referral-based."
+    },
+    "research": {
+      "standard_process": [
+        "Receive inquiry or referral from homeowner",
+        "Schedule and conduct on-site walkthrough and measurement",
+        "Prepare detailed estimate and quote (surface prep, materials, labor)",
+        "Present proposal and follow up to close the sale",
+        "Sign contract and collect deposit",
+        "Schedule job and order paint/materials",
+        "Prep site (cover floors, tape, sand, patch, prime)",
+        "Execute interior/exterior painting work",
+        "Conduct quality walkthrough with crew lead",
+        "Final client walkthrough and punch-list completion",
+        "Collect final payment and request review/referral",
+        "Follow up for warranty or repeat business"
+      ],
+      "common_ai_tool_categories": [
+        "Estimating and quoting software",
+        "CRM and lead management",
+        "Scheduling and dispatch tools",
+        "AI-powered photo/measurement and color visualization apps",
+        "Invoicing and payment processing",
+        "Review and reputation management",
+        "Marketing automation (email/SMS follow-up)",
+        "Chatbot/virtual receptionist for inquiry intake"
+      ],
+      "common_pain_points": [
+        "Inconsistent lead flow due to heavy reliance on referrals",
+        "Time-consuming manual estimating and quoting",
+        "Slow follow-up causing lost leads",
+        "Seasonal demand swings (weather-dependent exterior work)",
+        "Scheduling conflicts and crew utilization gaps",
+        "Material cost fluctuations affecting margins",
+        "Managing customer expectations on timeline and finish quality",
+        "Cash flow gaps between deposit and final payment",
+        "Limited time for marketing while running jobs",
+        "Capturing and showcasing before/after work for new clients"
+      ],
+      "industry_notes": "Residential painting in suburban markets like Johnson County, KS is highly relationship- and reputation-driven, making online reviews and referral nurturing critical for steady work. Small 4-person crews have limited administrative bandwidth, so lightweight, mobile-friendly tools that automate estimating, follow-up, and scheduling deliver the most value. Demand is seasonal with exterior work peaking in warmer months, so smoothing the pipeline with interior projects in winter helps stabilize revenue. Fast response to inquiries strongly correlates with win rates, and clear scope/price documentation reduces disputes and protects thin margins amid volatile material costs."
+    },
+    "scores": {
+      "functions": [
+        {
+          "function": "Lead follow-up & nurture",
+          "score": 9.5,
+          "rationale": "This is the owner's explicitly stated #1 pain. Leads go cold because he's painting all day and forgets to circle back, losing jobs to competitors. In a referral market a slow response cascades into lost neighbor referrals. AI-driven automated follow-up (texts/emails to unresponded estimates) directly recovers lost revenue with low effort and integrates with his phone-first, text-heavy workflow."
+        },
+        {
+          "function": "Estimating & quote generation",
+          "score": 9,
+          "rationale": "Second-named pain. He writes estimates manually at the kitchen table at night and is slow to turn them around. AI could speed quote drafting from walkthrough notes/photos and auto-flag stale quotes against current material prices, protecting margin. High impact but requires more structured inputs and accuracy validation than follow-up."
+        },
+        {
+          "function": "Scheduling & weather rescheduling",
+          "score": 7,
+          "rationale": "Real recurring headache reshuffling exterior jobs around rain. AI/automation could suggest reschedules and notify clients/crew, but his scheduling is fragmented across whiteboard, phone calendar, and head — requires consolidation first, reducing immediate feasibility."
+        },
+        {
+          "function": "Material ordering & price tracking",
+          "score": 6,
+          "rationale": "Material price volatility erodes margins and orders are phoned in manually. AI price-tracking and reorder prompts add value, but it's a secondary pain and depends on supplier data integration that's harder to automate cleanly."
+        },
+        {
+          "function": "Reputation & review generation",
+          "score": 6.5,
+          "rationale": "Reviews are critical in his referral-driven market and he 'hopes' for them. Automated post-job review requests would compound referral growth, but it's a smaller lever than fixing the lead leakage and estimate speed that feed the pipeline."
+        },
+        {
+          "function": "Bookkeeping & invoicing",
+          "score": 4,
+          "rationale": "Already handled adequately via QuickBooks with his wife's help; not a stated pain. Low marginal AI value relative to other functions."
+        },
+        {
+          "function": "Seasonal pipeline / demand smoothing",
+          "score": 5.5,
+          "rationale": "Major business challenge (winter slowdown), and AI-assisted marketing campaigns to drive interior work could help, but it's a strategic/marketing effort with longer payoff and more dependencies than the immediate operational wins."
+        }
+      ],
+      "chosen": "Lead follow-up & nurture",
+      "chosen_rationale": "It's the owner's clearly stated top priority ('Follow-up is killing me'), has the highest revenue recovery for the least effort, and fits his text/phone-first habits — unlike the CRM that was 'too much clicking' he abandoned. Automated, low-touch follow-up nudges to unresponded estimates plug the biggest leak in his funnel and protect the referral chain that drives his whole business. Estimating speed scored nearly as high, but follow-up requires simpler inputs, delivers faster ROI, and can realistically be adopted 'tomorrow' as he requested."
+    },
+    "diagnosis": {
+      "bottleneck": "Lead follow-up and estimate turnaround are bleeding jobs. Mike receives calls/texts, fits in walkthroughs around painting all day, then writes estimates at night in a Word template. When he's on a 3-day job he forgets to circle back, and prospects hire competitors. No CRM (he abandoned one as too clunky), everything lives in his head, a whiteboard, and his phone — so leads slip through and slow responses hurt in a referral-driven market where one missed neighbor can cost a string of jobs.",
+      "current_workflow": [
+        "Receive inquiry via call or text from referral or truck signage",
+        "Drive out within a couple days for on-site walkthrough and measurement",
+        "Write estimate in a Word doc template, usually at the kitchen table at night",
+        "Email estimate to homeowner",
+        "Try to follow up manually to close (often forgotten while on a job site)",
+        "Sign contract and collect deposit",
+        "Schedule job on garage whiteboard and phone calendar",
+        "Order paint by calling Sherwin-Williams Pro",
+        "Prep, paint, final walkthrough, collect balance via QuickBooks",
+        "Hope the client leaves a review"
+      ],
+      "recommended_ai_categories": [
+        {
+          "category": "CRM with automated lead follow-up & SMS/email nudges",
+          "named_tools": [
+            "Jobber",
+            "Housecall Pro"
+          ],
+          "why": "Both are painting/trades-built, mobile-first, and far simpler than the generic CRM he abandoned. The moment a lead texts or calls, it logs the contact and triggers automated follow-up sequences (text and email) so estimates that go quiet get nudged automatically while he's up on a ladder. Jobber's automated 'quote follow-up' reminders directly target the 'I forgot to circle back' problem, and both integrate with QuickBooks so his wife's bookkeeping stays intact.",
+          "estimated_time_saved": "5-7 hours/week plus an estimated 15-25% lift in quote close rate from timely follow-up"
+        },
+        {
+          "category": "AI-assisted estimating & quoting",
+          "named_tools": [
+            "Jobber quote builder",
+            "PaintScout"
+          ],
+          "why": "PaintScout is purpose-built for painters — reusable line items for surface prep, materials, and labor, with mobile quote creation on-site so he can hand a homeowner a professional quote before he leaves the driveway instead of writing it at the kitchen table at 9pm. Faster turnaround is directly tied to higher win rates, and templated material costs make it easy to re-price when Sherwin-Williams prices jump.",
+          "estimated_time_saved": "4-6 hours/week and same-day quote delivery vs. 1-3 day lag"
+        },
+        {
+          "category": "AI receptionist / call & text capture",
+          "named_tools": [
+            "Goodcall",
+            "Numa"
+          ],
+          "why": "He misses calls because he's painting all day. An AI receptionist answers, captures lead details, and texts him a summary so no inquiry goes unlogged — critical when a single missed call in a tight referral neighborhood costs a chain of jobs.",
+          "estimated_time_saved": "2-3 hours/week and prevents an estimated 1-3 lost leads/month"
+        },
+        {
+          "category": "Review & reputation automation",
+          "named_tools": [
+            "NiceJob",
+            "Podium"
+          ],
+          "why": "In a referral-driven Johnson County market, reviews compound. NiceJob (integrates with Jobber) auto-requests a Google review by text right after final payment, turning his 'hope they leave a review' into a reliable engine that feeds the next season's leads — and helps smooth the brutal winter slowdown by building visibility for interior work.",
+          "estimated_time_saved": "1-2 hours/week and steadier inbound lead flow"
+        }
+      ],
+      "expected_impact": "Consolidating onto one trades CRM (Jobber or Housecall Pro) with automated follow-up, on-site quoting, call capture, and review requests could recover 12-18 hours/week of evening admin, cut quote turnaround from days to same-day, and lift close rates 15-25% by eliminating dropped follow-ups. That likely means several additional booked jobs per month and a stronger review base to carry the crew through the winter exterior slump.",
+      "engagement_pitch": "Mike, you're running two full-time jobs and losing work the moment you climb a ladder. We can set up Jobber so leads get auto-followed-up by text, you build quotes on-site before you leave, and review requests fire automatically — all wired into your existing QuickBooks. Let's do a half-day setup and migrate your Word template into a reusable estimate system, and you'll stop losing neighbors to slow responses by next season's busy stretch.",
+      "urgency": "high"
+    },
+    "chosenFunction": "Lead follow-up & nurture"
+  },
+  {
+    "status": "ok",
+    "business": {
+      "businessName": "KC Auto Detail Pro",
+      "industry": "Mobile auto detailing",
+      "description": "Mobile detailing service that comes to the customer. Offering basic, full, and ceramic coating packages."
+    },
+    "research": {
+      "standard_process": [
+        "Customer inquiry received via phone, web form, or social media",
+        "Qualify lead and gather vehicle details, location, and service interest",
+        "Provide quote and recommend appropriate package (basic, full, ceramic)",
+        "Schedule appointment and confirm address and access",
+        "Send booking confirmation and reminders to customer",
+        "Route and dispatch technician to customer location",
+        "Conduct vehicle inspection and document pre-existing conditions",
+        "Perform detailing service per selected package",
+        "Quality check and customer walkthrough of completed work",
+        "Collect payment on-site or via invoice",
+        "Request review and follow-up for repeat or maintenance bookings"
+      ],
+      "common_ai_tool_categories": [
+        "AI scheduling and booking assistants",
+        "Route optimization software",
+        "CRM with automated follow-up",
+        "Chatbots for lead qualification and FAQs",
+        "Automated quoting/estimate tools",
+        "Review generation and reputation management",
+        "SMS/email marketing automation",
+        "Photo-based damage/condition assessment"
+      ],
+      "common_pain_points": [
+        "No-shows and last-minute cancellations",
+        "Inefficient routing increasing travel time and fuel costs",
+        "Inaccurate quotes leading to lost revenue or disputes",
+        "Weather-related rescheduling",
+        "Water and power access issues at customer sites",
+        "Inconsistent service quality across technicians",
+        "Seasonal demand fluctuations",
+        "Difficulty managing supplies and inventory in the field",
+        "Slow lead response times losing bookings to competitors",
+        "Collecting payments and managing tips on-site"
+      ],
+      "industry_notes": "Mobile auto detailing is location-dependent and highly schedule-sensitive, making route optimization and reliable booking critical. Ceramic coating is a premium, time-intensive upsell with higher margins but requires controlled conditions and longer cure times. Customer trust hinges on transparency (before/after photos, condition documentation). Recurring maintenance plans and membership models can stabilize revenue against seasonal swings. Weather and on-site logistics (water/power access) are recurring operational constraints unique to mobile vs. fixed-location detailing."
+    },
+    "scores": {
+      "functions": [
+        {
+          "function": "Lead intake & response",
+          "score": 9.2,
+          "rationale": "Leads arrive via call, web form, and Instagram DM but go unanswered when he's mid-job, and slow response loses deals to competitors on Google. An AI agent could respond instantly 24/7, qualify by vehicle/location/package, and capture leads he currently misses — directly tied to his stated #1 buy-tomorrow request."
+        },
+        {
+          "function": "Quoting",
+          "score": 8,
+          "rationale": "Quotes are done in his head from the driveway, causing inconsistency and delays. AI could standardize package-based quoting (basic/full/ceramic) with vehicle-condition modifiers, but the high variability of car condition limits full automation without his judgment."
+        },
+        {
+          "function": "Scheduling & booking",
+          "score": 8.8,
+          "rationale": "He manually juggles Google Calendar, deposits, and confirmations. AI could book qualified leads into the right slot, collect deposits to reduce no-shows, and sync everything — high impact and explicitly requested."
+        },
+        {
+          "function": "Route optimization",
+          "score": 8.3,
+          "rationale": "Jobs are booked in call order, causing zig-zag routing that wastes ~2 hours/day and gas. AI route sequencing across the metro is a clear, high-ROI win he specifically asked for, though it depends on bookings being geocoded first."
+        },
+        {
+          "function": "Appointment reminders & no-show reduction",
+          "score": 8.5,
+          "rationale": "No-shows and cancellations are killing revenue (half-day + gas lost). Automated reminder/confirmation texts plus deposit enforcement directly address a top pain and are easy to implement on existing text/Square stack."
+        },
+        {
+          "function": "Reviews & maintenance follow-up",
+          "score": 6.5,
+          "rationale": "He manually chases reviews and tries to set maintenance schedules. Automating follow-up boosts reputation and repeat revenue, but it's lower urgency than intake/scheduling pains."
+        },
+        {
+          "function": "Supply ordering & reconciliation",
+          "score": 4.5,
+          "rationale": "Evening admin like reconciling payments and reordering product is a real time drain but lower-value and more idiosyncratic; partial automation possible but not his priority."
+        },
+        {
+          "function": "Weather-dependent ceramic scheduling",
+          "score": 5.5,
+          "rationale": "Ceramic jobs require dry, shaded conditions and reschedule often due to weather. AI could flag weather risk and proactively reschedule, but mobile conditions remain outside his control, capping the benefit."
+        }
+      ],
+      "chosen": "Lead intake & response",
+      "chosen_rationale": "This is the highest-leverage, most automatable pain and sits at the front of his entire revenue funnel. He explicitly says he'd 'buy it tomorrow' if something could answer leads instantly, qualify them, and book the appointment. Today he loses leads to the next guy on Google whenever he's elbow-deep in a job, and the manual back-and-forth quoting wears him out. An AI agent that captures calls, web forms, and Instagram DMs, qualifies by vehicle/location/package, and hands off to booking would directly recover lost revenue, free his time, and naturally feed the adjacent high-value functions (scheduling, deposits to cut no-shows, and routing). Fixing intake first unlocks the most downstream value across his duct-taped stack of Square, Google Calendar, Google Voice, and social channels."
+    },
+    "diagnosis": {
+      "bottleneck": "Lead intake and response is entirely manual and owner-dependent. Every inquiry across phone, web form, and Instagram/Facebook DM funnels through one person juggling buffing, driving, and quoting. Slow responses lose leads to competitors on Google, no qualification means no-shows on high-value ceramic jobs, and nothing is connected — Square, Google Calendar, Google Voice, and social DMs are all stitched together by manual copy-paste.",
+      "current_workflow": [
+        "Inquiry arrives via phone call, website form, or Instagram/Facebook DM",
+        "Owner or tech manually responds (often delayed while mid-job)",
+        "Asks vehicle details, location, and service interest",
+        "Quotes from memory and recommends basic, full, or ceramic package",
+        "Manually locks in a date on Google Calendar",
+        "Texts customer to confirm address plus water/power access",
+        "Sends manual reminder texts before appointment",
+        "Routes jobs in the order they were booked, not by location",
+        "On-site inspection with photos stored in phone folders",
+        "Performs service, walkthrough, collects payment via Square",
+        "Manually requests review and pitches maintenance plan days later"
+      ],
+      "recommended_ai_categories": [
+        {
+          "category": "AI scheduling & booking assistant with unified lead capture",
+          "named_tools": [
+            "Calendly",
+            "GoHighLevel",
+            "Housecall Pro"
+          ],
+          "why": "GoHighLevel or Housecall Pro consolidates Instagram/Facebook DMs, web form, and Google Voice texts into one inbox with an AI agent that responds instantly 24/7, qualifies the lead (vehicle, location, package), and books directly into a connected calendar. Housecall Pro is purpose-built for mobile field-service trades and syncs scheduling, customer records, and payment — eliminating the copy-paste between Square and Google Calendar.",
+          "estimated_time_saved": "8-12 hours/week of manual quoting and back-and-forth; captures after-hours leads currently lost to competitors"
+        },
+        {
+          "category": "AI chatbot for lead qualification & instant quoting",
+          "named_tools": [
+            "ManyChat",
+            "Tidio"
+          ],
+          "why": "ManyChat connects directly to Instagram and Facebook DMs (your top lead channels) and auto-replies in seconds, asking the qualifying questions you ask by hand and steering toward the right package — including flagging ceramic jobs for weather/condition requirements before booking. This solves the 'lead goes to the next guy on Google' problem when you're elbow-deep in a job.",
+          "estimated_time_saved": "5-7 hours/week plus a meaningful lift in booked leads from faster response"
+        },
+        {
+          "category": "Automated SMS reminders & deposit collection",
+          "named_tools": [
+            "Housecall Pro",
+            "Textline",
+            "Square Appointments"
+          ],
+          "why": "Automated confirmation and reminder text sequences with a required deposit (via Square) directly attack your biggest pain — no-shows on 40-minute-drive ceramic jobs. A booked-but-unconfirmed slot triggers reminders; a deposit makes 'forgot' far less likely.",
+          "estimated_time_saved": "Eliminates most no-show losses — potentially recovering several half-days of revenue per month"
+        },
+        {
+          "category": "Route optimization software",
+          "named_tools": [
+            "Route4Me",
+            "OptimoRoute"
+          ],
+          "why": "OptimoRoute takes your day's confirmed jobs and sequences them by location instead of call order, cutting the zig-zag driving you estimate at 2 hours/day. It also factors time windows so ceramic and full details get appropriate slots.",
+          "estimated_time_saved": "Up to 10 hours/week of drive time and reduced fuel cost"
+        }
+      ],
+      "expected_impact": "Instant, automated responses across all channels stop lead leakage to competitors and free the owner from playing secretary mid-job. Deposit-backed reminders cut costly ceramic no-shows. Optimized routing reclaims ~2 hours of daily windshield time. A connected stack (intake → quote → booking → payment → review) replaces the duct-taped manual system, letting the owner focus on detailing while the back-end runs itself.",
+      "engagement_pitch": "You said you're the system — and that's exactly the problem. Let us replace the phone-and-folders setup with a connected intake engine: an AI assistant that answers every call, text, and DM in seconds, qualifies the customer, quotes the right package, takes a deposit, and books it into a route-optimized calendar — all while you're buffing a panel. We'll start with a 2-week pilot wiring your Instagram/Facebook, Google Voice, and Square into one Housecall Pro workflow with ManyChat lead capture, then add OptimoRoute for daily sequencing. You keep detailing; the busywork runs itself.",
+      "urgency": "high"
+    },
+    "chosenFunction": "Lead intake & response"
+  },
+  {
+    "status": "ok",
+    "business": {
+      "businessName": "Olathe Chiropractic Center",
+      "industry": "Chiropractic practice",
+      "description": "Chiropractic adjustments, sports rehab, and wellness plans for patients in Olathe, KS."
+    },
+    "research": {
+      "standard_process": [
+        "Patient inquiry and appointment scheduling",
+        "Insurance verification and benefits check",
+        "New patient intake and health history collection",
+        "Initial consultation and physical examination",
+        "Diagnostic imaging or assessment (X-rays, ROM testing)",
+        "Diagnosis and treatment plan development",
+        "Chiropractic adjustment and therapy delivery",
+        "Sports rehab and corrective exercise sessions",
+        "Progress tracking and reassessment",
+        "Wellness plan enrollment and maintenance care",
+        "Billing, claims submission, and payment collection",
+        "Patient follow-up and appointment reminders",
+        "Retention and reactivation outreach"
+      ],
+      "common_ai_tool_categories": [
+        "Scheduling and online booking automation",
+        "Patient communication and reminder tools (SMS/email)",
+        "EHR/EMR and chiropractic practice management software",
+        "Insurance verification and claims automation",
+        "Chatbots and virtual front-desk assistants",
+        "Review generation and reputation management",
+        "Marketing automation and lead nurturing",
+        "Documentation and SOAP note transcription (voice AI)",
+        "Patient education content generation",
+        "Analytics and patient retention prediction"
+      ],
+      "common_pain_points": [
+        "High no-show and cancellation rates",
+        "Time-consuming insurance verification and claim denials",
+        "Manual SOAP note documentation burden",
+        "Patient retention and drop-off after initial treatment",
+        "Front-desk overload with calls and scheduling",
+        "Converting wellness plan and rehab inquiries to enrollments",
+        "Managing online reviews and local reputation",
+        "Coordinating recurring care visits and reminders",
+        "Compliance with HIPAA and documentation standards",
+        "Inconsistent follow-up on lapsed patients"
+      ],
+      "industry_notes": "Chiropractic practices rely heavily on recurring visits and care-plan adherence, so patient retention and consistent communication drive revenue. Local SEO and reviews are critical for attracting Olathe-area patients. Insurance complexity (and growing cash-pay/wellness models) requires accurate verification and clear out-of-pocket communication. Sports rehab adds referral relationships with PCPs, trainers, and athletic programs. HIPAA compliance is essential for any AI tool handling patient data, and documentation efficiency directly impacts both compliance and provider time."
+    },
+    "scores": {
+      "functions": [
+        {
+          "function": "SOAP Note Documentation",
+          "score": 9.2,
+          "rationale": "Owner explicitly named this as the #1 pain — staying late nightly. AI dictation/ambient scribe tools can transcribe and structure notes in real time, reclaiming an hour+ per day. ChiroTouch integration paths exist. High impact, proven tech, directly tied to his stated wish."
+        },
+        {
+          "function": "Insurance Verification",
+          "score": 7.8,
+          "rationale": "Manual phone/portal checking eats front-desk hours. AI-assisted eligibility/benefits verification can automate this, but payer portal complexity and integration with ChiroTouch/billing service add friction. Strong ROI but more implementation risk than documentation."
+        },
+        {
+          "function": "Patient Retention & Lapsed Follow-up",
+          "score": 7.5,
+          "rationale": "No-shows and drop-off after visit 6-7 directly hit revenue. Automated, personalized re-engagement sequences and smarter reminders would help, and they admit they 'just don't do it.' High business value but requires behavior-change nudging, harder to guarantee outcomes."
+        },
+        {
+          "function": "Claims Denial Management",
+          "score": 6.5,
+          "rationale": "Denials waste staff hours. AI can flag likely denials pre-submission and triage appeals, but billing is outsourced, limiting direct control and integration leverage."
+        },
+        {
+          "function": "Review Generation & Reputation",
+          "score": 6,
+          "rationale": "Competitive Olathe market makes reviews matter for acquisition. Automated review requests post-visit are easy to deploy, but lower immediate financial impact than time/revenue leaks."
+        },
+        {
+          "function": "Scheduling & No-show Reduction",
+          "score": 6.8,
+          "rationale": "No-shows cost real money weekly. Smarter AI reminders, waitlist backfill, and risk scoring help, but existing text system is basic and gains depend on patient response."
+        }
+      ],
+      "chosen": "SOAP Note Documentation",
+      "chosen_rationale": "It's the owner's explicitly stated top priority ('the SOAP notes, no question'), delivers immediate, measurable relief by reclaiming an hour-plus every evening, and has mature, low-risk AI ambient-scribe solutions that work alongside ChiroTouch. Unlike retention or insurance work, success doesn't depend on patient behavior or outsourced partners — it's fully within his control and yields fast, tangible quality-of-life and capacity gains, freeing him to address downstream issues next."
+    },
+    "diagnosis": {
+      "bottleneck": "Manual SOAP note documentation is forcing the provider to stay late every night and eat lunch at his desk, creating a chronic time drain that compounds the practice's other unaddressed problems (no-shows, insurance verification, lapsed-patient follow-up). Documentation is the chosen focus, but it's also the keystone constraint stealing the owner's evenings and capacity.",
+      "current_workflow": [
+        "Patient found via Google or referral, books online or calls",
+        "Front desk manually verifies insurance and benefits by phone/payer portal",
+        "Patient completes intake on paper clipboard or basic forms",
+        "Provider conducts consult, exam, X-rays, and ROM testing",
+        "Care plan built and recurring visits scheduled",
+        "First adjustment delivered",
+        "Recurring adjustments, rehab exercises, and reassessments every few weeks",
+        "Provider handwrites/types SOAP notes at end of day, staying ~1 hour late",
+        "Claims submitted through outside billing company, denials fought manually",
+        "Semi-automated text reminders plus manual confirmation calls",
+        "Inconsistent or no outreach to lapsed patients after visit 6-7"
+      ],
+      "recommended_ai_categories": [
+        {
+          "category": "AI ambient/voice SOAP documentation",
+          "named_tools": [
+            "Jane AI Scribe",
+            "Heidi Health",
+            "DeepScribe",
+            "Freed AI"
+          ],
+          "why": "ChiroTouch supports SOAP templating but still requires manual entry. An ambient AI scribe captures the adjustment/exam encounter and auto-structures it into chiropractic SOAP format (subjective, objective, ROM findings, CPT-aligned plan), eliminating the after-hours documentation pile. Confirm BAA/HIPAA coverage before any integration with ChiroTouch.",
+          "estimated_time_saved": "5-7 hours/week (recovers the nightly late hour plus desk lunches)"
+        },
+        {
+          "category": "Insurance verification & eligibility automation",
+          "named_tools": [
+            "pVerify",
+            "Availity Essentials",
+            "Apex EDI"
+          ],
+          "why": "Automated real-time eligibility checks against payer data replace the manual phone/portal grind and surface out-of-pocket estimates before the visit, reducing the clean claims that currently get denied and freeing front-desk hours.",
+          "estimated_time_saved": "6-10 hours/week across front-desk staff"
+        },
+        {
+          "category": "Retention & lapsed-patient reactivation automation",
+          "named_tools": [
+            "RevenueWell",
+            "PatientPop",
+            "Weave"
+          ],
+          "why": "Care-plan adherence is the practice's revenue engine, and drop-off after visit 6-7 is the biggest leak. These tools automate gap-in-care detection, recurring-visit reminders, and reactivation campaigns that nobody currently has time to run manually.",
+          "estimated_time_saved": "4-6 hours/week plus recovered no-show/drop-off revenue"
+        },
+        {
+          "category": "Review generation & reputation management",
+          "named_tools": [
+            "Birdeye",
+            "Podium"
+          ],
+          "why": "In saturated Olathe, reviews drive new-patient acquisition. Automated post-visit review requests via SMS replace the inconsistent manual asking and strengthen local SEO.",
+          "estimated_time_saved": "2-3 hours/week and stronger local ranking"
+        }
+      ],
+      "expected_impact": "Reclaiming 5-7 evening hours weekly via an AI scribe, cutting no-shows and care-plan drop-off through automated retention outreach, and eliminating manual eligibility checks could conservatively recover $3,000-6,000/month in retained-visit and reduced-denial revenue while giving the owner his evenings back.",
+      "engagement_pitch": "You told us the SOAP notes are stealing your evenings and the retention drop-off is bleeding revenue — both are fixable now. Let's start with a HIPAA-compliant AI scribe piloted alongside ChiroTouch so you stop staying late within two weeks, then layer in automated insurance verification and lapsed-patient reactivation. We'll handle the BAA review, tool selection, and integration so nothing breaks your existing ChiroTouch and billing workflow. One 30-minute call to map the rollout.",
+      "urgency": "high"
+    },
+    "chosenFunction": "SOAP Note Documentation"
+  },
+  {
+    "status": "ok",
+    "business": {
+      "businessName": "Heartland Plumbing Services",
+      "industry": "Plumbing contractor",
+      "description": "Residential plumbing repairs, water heater installs, and drain cleaning across the KC metro."
+    },
+    "research": {
+      "standard_process": [
+        "Receive customer inquiry via phone, web form, or referral",
+        "Capture job details and qualify the service request",
+        "Schedule appointment and assign a technician",
+        "Dispatch technician with route and job information",
+        "Perform on-site diagnosis and provide written estimate",
+        "Obtain customer approval for scope and pricing",
+        "Complete repair or installation work",
+        "Collect payment and process invoice",
+        "Send follow-up, warranty info, and request review",
+        "Schedule any needed follow-up or maintenance"
+      ],
+      "common_ai_tool_categories": [
+        "AI scheduling and dispatch optimization",
+        "Customer communication and chatbots/virtual receptionists",
+        "CRM with lead tracking and automated follow-up",
+        "Automated quoting and estimate generation",
+        "Route optimization and fleet management",
+        "Review generation and reputation management",
+        "Voice transcription and call analytics",
+        "Inventory and parts demand forecasting"
+      ],
+      "common_pain_points": [
+        "Missed or after-hours calls leading to lost leads",
+        "Inefficient scheduling and last-minute cancellations causing idle technician time",
+        "Inconsistent or slow estimate turnaround",
+        "Technician shortages and difficulty hiring skilled labor",
+        "Cash flow gaps from delayed invoicing or unpaid jobs",
+        "Inaccurate job duration estimates disrupting daily routes",
+        "Truck inventory stockouts requiring repeat trips",
+        "Inconsistent customer follow-up hurting repeat business and reviews",
+        "Seasonal demand spikes (winter freezes) overwhelming capacity"
+      ],
+      "industry_notes": "Residential plumbing is highly emergency-driven, so fast response times and 24/7 availability are major competitive differentiators. Trust and local reputation strongly drive customer acquisition, making online reviews and referrals critical. Pricing transparency and clear written estimates reduce disputes. KC metro experiences seasonal demand spikes from winter pipe freezes and summer water heater failures, so flexible capacity planning matters. Licensing, permitting, and code compliance vary by municipality across the metro. Recurring revenue opportunities exist through maintenance plans and water heater replacement cycles."
+    },
+    "scores": {
+      "functions": [
+        {
+          "function": "Inbound call answering & lead capture",
+          "score": 9.5,
+          "rationale": "The #1 pain by their own admission. A four-truck crew misses calls when everyone's on a job, and emergency callers (flooded basement) don't leave voicemails — they call the next plumber. AI voice agent can answer 24/7, capture address and problem, and prevent the handful of lost jobs weekly. Highest direct revenue impact and explicitly the task the owner would hand off 'in a heartbeat.'"
+        },
+        {
+          "function": "Appointment scheduling & booking",
+          "score": 8.5,
+          "rationale": "Owner wants something that books easy jobs automatically and only escalates complex ones to him. Integrates with their ServiceTitan dispatch. AI triage could book routine repairs/drain cleaning while flagging tricky jobs, reclaiming his mornings and evenings. Strong fit but depends on the call-capture layer working first."
+        },
+        {
+          "function": "Review requests & follow-up",
+          "score": 7.5,
+          "rationale": "Consistently slips off the list and hurts their online presence despite strong in-person service. Easy to automate with triggered post-job texts/emails. High ROI for lead generation but lower urgency than the bleeding from missed calls."
+        },
+        {
+          "function": "Peak-demand triage & overflow management",
+          "score": 7,
+          "rationale": "Winter freeze and summer water-heater spikes cause 60-70 call days where they turn away customers permanently. AI could prioritize/triage, capture overflow, set callback expectations, and route by urgency and tech proximity. High value but seasonal and more complex to implement."
+        },
+        {
+          "function": "Dispatch & routing optimization",
+          "score": 6,
+          "rationale": "Much tribal knowledge lives in the owner's head (who's good at water heaters, who's near Overland Park, parts on trucks). AI could optimize routing, but they're underusing ServiceTitan's existing capabilities — better addressed by proper configuration first than new AI tooling."
+        },
+        {
+          "function": "Estimating & invoicing/reconciliation",
+          "score": 4.5,
+          "rationale": "Sandra builds estimates from a price sheet and the owner reconciles payments nightly. Some automation possible, but ServiceTitan and QuickBooks already cover most of this; lower incremental AI value and not a stated top pain."
+        }
+      ],
+      "chosen": "Inbound call answering & lead capture",
+      "chosen_rationale": "This is the clearest, highest-value opportunity: missed calls are the owner's explicitly stated #1 problem, costing several jobs per week in a high-ticket trade where one captured emergency call can mean $1,000+. An AI voice agent answers every call 24/7, captures address and problem, and books or escalates — directly stopping revenue leakage, freeing Sandra and the owner, and naturally enabling the next wins (scheduling automation and review follow-up). It's the foundation that the other top opportunities build on, and it addresses the pain the owner most wants gone."
+    },
+    "diagnosis": {
+      "bottleneck": "Missed inbound calls during jobs and seasonal spikes are bleeding leads — a four-truck crew with no one free to answer means flooded-basement callers (who never leave voicemails) go straight to a competitor, costing several jobs a week. Compounding this, post-job review requests consistently fall off, suppressing the online reputation that actually drives this referral-and-Google-based business.",
+      "current_workflow": [
+        "Customer calls (Google/referral) when a problem is already leaking",
+        "Mike or Sandra answers if available; otherwise rings to voicemail and is lost",
+        "Capture address and problem, qualify urgency",
+        "Schedule same-day for emergencies via ServiceTitan, dispatch off a whiteboard plus Mike's mental map of skills/location/truck parts",
+        "Tech arrives, diagnoses, hands over written estimate built by Sandra from a price sheet",
+        "Customer approves, work performed, payment taken on-site via card reader or check",
+        "Follow-up and review request intended but frequently skipped",
+        "Evening reconciliation of payments, invoicing, and payroll in QuickBooks"
+      ],
+      "recommended_ai_categories": [
+        {
+          "category": "AI virtual receptionist / 24-7 call answering with booking",
+          "named_tools": [
+            "Avoca AI",
+            "Rilla",
+            "Goodcall",
+            "Ruby Receptionists"
+          ],
+          "why": "An AI voice agent answers every call instantly — including when all four techs are on jobs and during 60-70 call winter freeze days — captures address, problem, and urgency, and books straightforward jobs directly into ServiceTitan while escalating complex or high-value calls to Mike. Avoca and Rilla are purpose-built for home-services and integrate with ServiceTitan, directly killing the 'rings to voicemail, caller dials the next guy' leak.",
+          "estimated_time_saved": "Recovers ~4-6 lost jobs/week and frees Mike's 6am dispatch hours; ~10-12 hours/week of phone juggling off Mike and Sandra"
+        },
+        {
+          "category": "Automated review generation & reputation management",
+          "named_tools": [
+            "NiceJob",
+            "Podium",
+            "Birdeye"
+          ],
+          "why": "Triggers an automatic text/email review request immediately after job completion (synced to ServiceTitan job-close), so the 'we're great in person but nobody chases reviews' gap closes itself. Given that Google and referrals are the primary acquisition channel, a steady review flow compounds directly into more inbound calls.",
+          "estimated_time_saved": "Eliminates the dropped follow-up task entirely; 3-4 hours/week plus a measurable rise in review volume"
+        },
+        {
+          "category": "ServiceTitan configuration & workflow automation",
+          "named_tools": [
+            "ServiceTitan (Dispatch Pro, Phones Pro, automated follow-up sequences)"
+          ],
+          "why": "Mike admits they use less than half of ServiceTitan's capability. Activating Dispatch Pro for skill/location-based assignment moves the whiteboard and 'who's good at water heaters / who's near Overland Park / what parts are on which truck' out of Mike's head, and built-in automated follow-up can handle reminders. Configuring existing licensed software is faster ROI than buying new tools.",
+          "estimated_time_saved": "2-3 hours/morning of manual dispatch and route-building"
+        },
+        {
+          "category": "AI overflow triage for seasonal demand spikes",
+          "named_tools": [
+            "Avoca AI (overflow mode)",
+            "Numa"
+          ],
+          "why": "During winter freeze surges the AI agent can intake and triage all 60-70 calls simultaneously, capture every customer, and queue them by severity so no good customer is silently turned away and lost permanently — preserving the lead even when capacity is maxed.",
+          "estimated_time_saved": "Captures 100% of spike-day leads vs. current triage-and-turn-away losses"
+        }
+      ],
+      "expected_impact": "Capturing even 4 of the ~5 weekly missed jobs at a conservative residential ticket adds meaningful monthly revenue, while consistent review requests strengthen the Google/referral funnel that feeds new calls. Combined, this gives Mike his mornings and evenings back by removing phone triage, dispatch guesswork, and follow-up busywork.",
+      "engagement_pitch": "Mike, you said you'd hand off the phone in a heartbeat if you trusted it'd get done right — let's start there. We'll deploy an AI receptionist wired into your existing ServiceTitan that answers every call 24/7, books the easy jobs, and only escalates the complicated ones to you, then bolt on automated review requests that fire the moment a job closes. We'll also finally configure the half of ServiceTitan you're already paying for. Phase one targets the missed-call leak and reviews — measurable in 30 days — before freeze season slams you.",
+      "urgency": "high"
+    },
+    "chosenFunction": "Inbound call answering & lead capture"
+  },
+  {
+    "status": "ok",
+    "business": {
+      "businessName": "KC Wedding Photography",
+      "industry": "Wedding photography",
+      "description": "Full-day wedding photography and videography coverage for couples in Kansas City and surrounding areas."
+    },
+    "research": {
+      "standard_process": [
+        "Lead inquiry and initial contact via website, referral, or social media",
+        "Consultation call or meeting to understand couple's vision and date availability",
+        "Send proposal, package options, and pricing",
+        "Contract signing and deposit collection",
+        "Engagement session scheduling and shoot (if included)",
+        "Pre-wedding planning: timeline creation, shot list, venue coordination",
+        "Final payment collection before event",
+        "Wedding day full coverage: photography and videography",
+        "Image and footage backup and culling",
+        "Photo editing and color correction",
+        "Video editing and highlight reel production",
+        "Client gallery delivery and review",
+        "Album design and print fulfillment",
+        "Final delivery of all deliverables",
+        "Post-delivery follow-up, reviews, and referral requests"
+      ],
+      "common_ai_tool_categories": [
+        "AI photo culling and selection tools",
+        "AI photo editing and retouching software",
+        "AI video editing and highlight generation",
+        "Automated client gallery and delivery platforms",
+        "CRM and lead management with AI automation",
+        "AI scheduling and calendar assistants",
+        "AI chatbots for inquiry response",
+        "Email marketing automation",
+        "AI-assisted social media content and captioning",
+        "Bookkeeping and invoicing automation"
+      ],
+      "common_pain_points": [
+        "Time-intensive manual photo culling from thousands of images",
+        "Long editing turnaround times causing client impatience",
+        "Seasonal demand spikes and uneven booking flow",
+        "Managing multiple inquiries and slow lead response times",
+        "Coordinating timelines with venues, planners, and vendors",
+        "Large file storage, backup, and data loss risks",
+        "Inconsistent editing styles across photographers/editors",
+        "Contract, payment, and deposit tracking",
+        "Weather and scheduling contingencies for outdoor shoots",
+        "Standing out in a competitive local market"
+      ],
+      "industry_notes": "Wedding photography is highly seasonal in Kansas City with peak demand in late spring through fall. Bookings often happen 12-18 months in advance, making lead nurturing and CRM critical. Couples prioritize reviews, portfolio quality, and personality fit, so reputation management and responsiveness drive conversions. Deliverable turnaround speed is a major satisfaction factor; AI culling and editing can dramatically reduce post-production time. Bundling photography with videography increases average contract value. Local SEO, wedding directories (The Knot, WeddingWire, Zola), and venue partnerships are key referral channels."
+    },
+    "scores": {
+      "functions": [
+        {
+          "function": "Photo culling and first-pass image selection",
+          "score": 9.5,
+          "rationale": "Explicitly named the #1 pain point — hours per wedding spent culling 4,000 images to 700. AI culling tools (Aftershoot, already on their radar) are mature and purpose-built for this exact task, integrate with Lightroom, and deliver immediate, measurable hours-back ROI. Directly attacks turnaround time, the issue 'killing me right now.'"
+        },
+        {
+          "function": "Lead response and inquiry-to-booking",
+          "score": 8.5,
+          "rationale": "Slow lead response loses bookings to competitors who reply first. An AI responder/chatbot that answers inquiries instantly and books consultation calls would protect revenue and free evenings. HoneyBook supports automation, but truly fast, conversational AI capture would be a strong second win."
+        },
+        {
+          "function": "Lead nurturing over the 12-18 month booking cycle",
+          "score": 7.5,
+          "rationale": "Couples book far in advance, requiring sustained nurture. AI-driven sequenced follow-ups and personalized content could keep leads warm and improve conversion, smoothing the seasonal cash-flow gap. High value but more of an enhancement than a top bottleneck."
+        },
+        {
+          "function": "Photo and video editing/color correction",
+          "score": 6.5,
+          "rationale": "Major time sink and contributor to backlog. AI editing presets and batch color-matching tools exist and can speed work, but quality sensitivity and the creative judgment involved make this a partial automation versus the cleaner win of culling."
+        },
+        {
+          "function": "Album design",
+          "score": 5.5,
+          "rationale": "Time-consuming and rules-based enough that AI/auto-layout tools could help, but lower frequency and volume impact than culling or lead response."
+        },
+        {
+          "function": "File management, backup, and invoicing",
+          "score": 4.5,
+          "rationale": "Largely solved by existing stack (HoneyBook, Backblaze, dual drives). Some automation gains possible but low marginal value and not a stated pain."
+        },
+        {
+          "function": "Marketing and review collection",
+          "score": 4,
+          "rationale": "Off-season activity that AI could assist with (content generation, review request automation), but not a bottleneck and lower urgency than core production tasks."
+        }
+      ],
+      "chosen": "Photo culling and first-pass image selection",
+      "chosen_rationale": "The owner named culling 'hands down' as the task they most want to offload, and it directly drives the turnaround backlog that is 'killing me right now.' AI culling tools like Aftershoot are proven, affordable, Lightroom-integrated, and already on their radar — meaning low adoption friction and fast time-to-value. Automating the first pass on thousands of images recovers hours per wedding, lets them shoot and book more during peak season, and accelerates delivery to review-sensitive clients. It is the highest-impact, lowest-risk, fastest-to-implement opportunity in their workflow."
+    },
+    "diagnosis": {
+      "bottleneck": "Manual photo culling is the single biggest time sink — going through ~4,000 raw images per wedding to dump blinks and out-of-focus shots and select ~700 keepers eats entire evenings per event, compounding into a turnaround backlog during the May–October peak season when the owner should be shooting and booking instead. Slow lead response is a close secondary bottleneck threatening conversions.",
+      "current_workflow": [
+        "Lead inquiry arrives via The Knot, WeddingWire, Instagram, or referral through website contact form",
+        "Manual follow-up, then consultation call or in-person meeting to discuss vision and date",
+        "Send package options and pricing via HoneyBook",
+        "Contract signing and deposit collection in HoneyBook",
+        "Engagement session shoot (if included)",
+        "Pre-wedding planning: timeline, shot list, venue and planner coordination",
+        "Final payment collection before wedding via HoneyBook",
+        "Full wedding day photography and videography coverage",
+        "Same-night backup to two external drives plus Backblaze",
+        "Manual culling of ~4,000 images down to ~700 keepers in Lightroom",
+        "Photo editing and color correction in Lightroom/Photoshop",
+        "Highlight reel editing in Premiere by video editor",
+        "Client gallery delivery via Pic-Time",
+        "Album design and print fulfillment",
+        "Final delivery and post-delivery review/referral follow-up"
+      ],
+      "recommended_ai_categories": [
+        {
+          "category": "AI photo culling and selection",
+          "named_tools": [
+            "Aftershoot",
+            "Narrative Select",
+            "FilterPixel"
+          ],
+          "why": "Directly attacks the #1 bottleneck. Aftershoot integrates with Lightroom and automatically flags blinks, closed eyes, blurry and duplicate shots, then selects keepers based on your trained preferences — turning a multi-hour manual first pass into minutes. Narrative Select is a strong culling-focused alternative with excellent face/focus detection.",
+          "estimated_time_saved": "3-5 hours per wedding on culling alone; multiply across a peak-season weekend backlog"
+        },
+        {
+          "category": "AI photo editing and retouching",
+          "named_tools": [
+            "Imagen AI",
+            "Aftershoot Edits"
+          ],
+          "why": "After culling, Imagen AI learns your Lightroom editing style from past catalogs and applies consistent color correction and edits in bulk — solving both turnaround speed and the style-consistency problem across shooters/editors.",
+          "estimated_time_saved": "2-4 hours per wedding on first-pass editing and color matching"
+        },
+        {
+          "category": "AI chatbot / lead response automation",
+          "named_tools": [
+            "HoneyBook (Smart Files + scheduler)",
+            "Manychat"
+          ],
+          "why": "You already pay for HoneyBook — its automation, instant inquiry replies, and built-in scheduler can auto-respond to leads within minutes and offer consultation booking without you babysitting your inbox at midnight. Manychat handles Instagram/Facebook DM lead capture from your social channels.",
+          "estimated_time_saved": "5-8 hours/week in peak season plus higher booking conversion from sub-hour response"
+        },
+        {
+          "category": "CRM lead nurturing automation",
+          "named_tools": [
+            "HoneyBook automations",
+            "Mailchimp"
+          ],
+          "why": "With 12-18 month booking cycles, automated drip sequences keep long-horizon leads warm and trigger payment-date and planning-milestone reminders automatically, reducing dropped follow-ups and smoothing seasonal cash flow.",
+          "estimated_time_saved": "3-5 hours/week of manual follow-up and tracking"
+        },
+        {
+          "category": "AI social and review/reputation management",
+          "named_tools": [
+            "ChatGPT",
+            "Canva Magic Studio"
+          ],
+          "why": "Off-season marketing and review/referral requests can be templated and scheduled. AI-drafted captions, post scheduling, and review-request sequences keep your reputation pipeline active without consuming shoot-season time.",
+          "estimated_time_saved": "2-3 hours/week in off-season"
+        }
+      ],
+      "expected_impact": "Combining Aftershoot/Narrative for culling with Imagen for editing can realistically cut post-production turnaround by 50-70%, eliminating the summer editing backlog and getting galleries to couples faster — the top satisfaction driver. Faster, automated lead response directly lifts booking conversion in a market where replies in hours win contracts. Net effect: more weekends available to shoot and book, shorter delivery times, better reviews, and steadier nurturing of the 12-18 month booking pipeline.",
+      "engagement_pitch": "You already named culling as the thing you'd hand off tomorrow — let's start there. I'll get Aftershoot trained on your keeper preferences and integrated with your Lightroom workflow, then layer Imagen for style-consistent first-pass edits, so your summer backlog never builds. In parallel we'll switch on HoneyBook's automation and scheduler so leads get an instant reply and can self-book a consult while you're out shooting. We can pilot culling on your next two weddings and measure the hours saved before expanding.",
+      "urgency": "high"
+    },
+    "chosenFunction": "Photo culling and first-pass image selection"
+  },
+  {
+    "status": "ok",
+    "business": {
+      "businessName": "Shawnee Pest Control",
+      "industry": "Pest control",
+      "description": "Residential pest control, termite treatment, and quarterly prevention plans in Shawnee and western KC suburbs."
+    },
+    "research": {
+      "standard_process": [
+        "Lead intake via phone, web form, or referral",
+        "Qualify lead and identify pest type and property details",
+        "Schedule initial inspection or service visit",
+        "Conduct on-site inspection and identify infestation/risk",
+        "Provide quote and recommend treatment or prevention plan",
+        "Customer approves and signs service agreement",
+        "Dispatch technician with route-optimized schedule",
+        "Perform treatment or quarterly prevention service",
+        "Document findings, materials used, and treatment areas",
+        "Process payment and set up recurring billing for plans",
+        "Schedule follow-up or next quarterly visit",
+        "Send reminders and request reviews/referrals"
+      ],
+      "common_ai_tool_categories": [
+        "Scheduling and dispatch automation",
+        "Route optimization software",
+        "CRM with customer history tracking",
+        "Automated appointment reminders (SMS/email)",
+        "Online booking and lead capture chatbots",
+        "Review generation and reputation management",
+        "Billing and recurring payment automation",
+        "Voice AI for after-hours call handling",
+        "Marketing automation for seasonal campaigns",
+        "Technician mobile reporting/photo documentation"
+      ],
+      "common_pain_points": [
+        "No-shows and last-minute cancellations",
+        "Seasonal demand spikes (spring/summer) straining capacity",
+        "Inefficient routing increasing fuel and drive time",
+        "Customer churn on quarterly prevention plans",
+        "Missed calls during service hours losing leads",
+        "Manual scheduling and rescheduling overhead",
+        "Tracking chemical/material usage and compliance reporting",
+        "Collecting payments and managing recurring billing",
+        "Weather-dependent rescheduling for treatments",
+        "Differentiating from larger national competitors"
+      ],
+      "industry_notes": "Pest control is highly seasonal and recurring-revenue driven; quarterly prevention plans are the core profit engine, so retention and reliable scheduling matter most. Termite work often requires state licensing, inspection documentation, and warranty/bond tracking in Kansas. Local SEO and reputation management are critical for residential lead generation in suburban markets like Shawnee and western KC. Route density within a service territory directly impacts margins, making geographic clustering of appointments valuable. Compliance with EPA and state pesticide application regulations requires accurate record-keeping of materials and treatment locations."
+    },
+    "scores": {
+      "functions": [
+        {
+          "function": "Inbound lead capture & response (missed calls / web form)",
+          "score": 9.2,
+          "rationale": "Seasonal call volume overwhelms a 2-person team and lost leads directly cost revenue. An AI receptionist/voice agent plus instant form follow-up can capture calls 24/7, qualify by pest type, and book inspections without Sherry or the owner picking up. High impact, clear ROI, low integration risk."
+        },
+        {
+          "function": "Quarterly plan retention / churn reduction",
+          "score": 8.5,
+          "rationale": "Retention IS the business model and churn is a top-2 stated pain. AI can run proactive value communication (seasonal bug forecasts, 'here's what we caught' summaries), predict at-risk accounts, and trigger save offers. High value but depends on customer data and messaging discipline."
+        },
+        {
+          "function": "Route optimization & scheduling/rescheduling",
+          "score": 8,
+          "rationale": "Owner spends an hour daily routing and weather reroutes are a recurring mess. AI/optimization can automate routing and weather-triggered rescheduling, reclaiming owner time. Strong fit but much of this is solvable with existing route-optimization tools layered on PestPac."
+        },
+        {
+          "function": "Chemical/treatment & warranty recordkeeping (compliance)",
+          "score": 7.5,
+          "rationale": "State-mandated documentation is a license-level risk and techs resist field entry. AI voice-to-record and auto-validation against required fields could ease entry and flag gaps, but compliance accuracy demands tight controls and integration to PestPac, raising effort."
+        },
+        {
+          "function": "Billing & payment recovery",
+          "score": 6,
+          "rationale": "Failed payments and double-entry cause leakage, but PestPac/QuickBooks already handle core billing. AI adds modest value via automated dunning and reconciliation — useful but lower marginal impact than lead capture or retention."
+        }
+      ],
+      "chosen": "Inbound lead capture & response (missed calls / web form)",
+      "chosen_rationale": "This is the highest-leverage, lowest-risk starting point. The owner explicitly says lost leads during the spring/summer crush hurt the business and wants to 'never lose another lead.' An AI voice agent + automated form follow-up directly converts demand they're already paying Google to generate, books inspections, and qualifies pest type — relieving both the owner and Sherry during peak load. It produces measurable revenue lift fast and naturally feeds the downstream priorities (scheduling and retention) once proven."
+    },
+    "diagnosis": {
+      "bottleneck": "Inbound leads are lost during spring/summer demand spikes because the entire phone and form intake depends on two people (the owner and Sherry), who are often in the field or buried in scheduling. Missed calls become missed revenue, and there's no after-hours or overflow capture — every unanswered ring is a lead that calls a national competitor instead.",
+      "current_workflow": [
+        "Lead comes in via phone call, website form, or referral",
+        "Sherry or owner attempts same-day callback",
+        "Qualify the pest type (ants, mice, spiders vs. termite which is a separate process)",
+        "Schedule an on-site inspection",
+        "Tech inspects property and writes up quote",
+        "Customer signs off and gets added to the schedule",
+        "Treatment performed; recurring billing set up for quarterly plans",
+        "Customer enters 90-day rotation with manual text reminders before each visit"
+      ],
+      "recommended_ai_categories": [
+        {
+          "category": "Voice AI for after-hours and overflow call handling",
+          "named_tools": [
+            "Goodcall",
+            "Rosie",
+            "Smith.ai"
+          ],
+          "why": "Goodcall and Rosie are purpose-built for home/field-service businesses and can answer every call when Sherry and you are tied up or it's after hours — capturing caller name, pest type, address, and booking the inspection straight into your calendar. Smith.ai adds live-agent backup for the termite calls that need nuance. This directly stops the seasonal lead bleed you named as a top-two problem.",
+          "estimated_time_saved": "10-15 hours/week during peak season, plus recovery of an estimated 20-30% of currently-missed leads"
+        },
+        {
+          "category": "AI web chat / lead capture widget",
+          "named_tools": [
+            "Podium",
+            "Thumbtack lead tools",
+            "Tidio"
+          ],
+          "why": "Podium integrates SMS-based lead capture and webchat so a website visitor at 9pm gets an instant reply and qualification instead of a static form that sits until morning. It also funnels into review generation, which matters for your local SEO spend. Tidio is a lower-cost chatbot alternative if you want to start small.",
+          "estimated_time_saved": "3-5 hours/week of manual form follow-up and faster speed-to-lead"
+        },
+        {
+          "category": "AI route optimization",
+          "named_tools": [
+            "Routific",
+            "OptimoRoute",
+            "PestPac Routing add-on"
+          ],
+          "why": "You're spending an hour every morning doing what software should do, plus rainy-day reshuffles. Routific and OptimoRoute auto-cluster appointments by geography (critical for your margin since route density drives profit) and re-optimize when weather forces rescheduling. Check PestPac's native routing first since you already pay for it.",
+          "estimated_time_saved": "5-7 hours/week of owner time plus reduced fuel/drive costs"
+        },
+        {
+          "category": "Automated reminders & retention messaging",
+          "named_tools": [
+            "Weave",
+            "Podium",
+            "NiceJob"
+          ],
+          "why": "Your real money problem is quarterly-plan churn — people cancel when they don't see bugs. Automated, value-framed reminders ('your prevention barrier is being renewed') and seasonal pest-pressure messaging keep the plan top-of-mind so they don't cancel and panic-call later. Weave and Podium handle two-way SMS; NiceJob drives the review requests that protect your local ranking.",
+          "estimated_time_saved": "4-6 hours/week of manual texting plus measurable churn reduction"
+        },
+        {
+          "category": "Mobile field documentation with AI assist",
+          "named_tools": [
+            "PestPac Mobile",
+            "FieldRoutes",
+            "Jobber"
+          ],
+          "why": "Techs hate filling out chemical/treatment records, but Kansas EPA compliance is your license on the line. PestPac Mobile (native to your stack) with voice-to-text and photo capture cuts field data entry friction and keeps application records, termite bonds, and warranty paperwork audit-ready without double-entry.",
+          "estimated_time_saved": "3-4 hours/week of cleanup and re-entry, plus audit risk reduction"
+        }
+      ],
+      "expected_impact": "Recovering even 20-30% of missed peak-season calls and trimming quarterly churn a few points compounds directly into recurring revenue, which is your core profit engine. Combined, voice AI + route optimization + retention messaging give you back roughly 20+ hours a week — freeing the time you currently lose until 7pm so you can actually work on growth.",
+      "engagement_pitch": "You told me the whole business is keeping people on the quarterly plan, yet you're losing leads to missed calls and bleeding customers to churn — while spending an hour a day doing routing a computer should handle. Let's start with one high-leverage fix: a voice AI that answers every call you and Sherry can't get to and books the inspection automatically. We can pilot it in 2-3 weeks before spring hits, prove the recovered-lead number, then layer in route optimization and retention messaging. You stop losing revenue at the front door and get your evenings back.",
+      "urgency": "high"
+    },
+    "chosenFunction": "Inbound lead capture & response (missed calls / web form)"
+  }
+]

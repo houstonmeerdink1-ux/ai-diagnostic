@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__46f09431-bea4-4b83-b541-76e4f30ab4bc__search_files",
+      "Bash(gh auth *)",
+      "Bash(gh repo *)",
+      "Bash(git config *)",
+      "Read(//Users/HoustonMeerdink_1/.config/gh/**)",
+      "Read(//Users/HoustonMeerdink_1/**)",
+      "Bash(curl -s \"https://api.github.com/users/houstonmeerdink1-ux/repos?per_page=100&sort=updated\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" \"https://api.github.com/users/houstonmeerdink1-ux\")",
+      "Bash(curl -s \"https://api.github.com/users/houstonmeerdink1-ux\")",
+      "Bash(curl -s \"https://api.github.com/users/houstonmeerdink1-ux/repos?per_page=100\")",
+      "Bash(ssh -o StrictHostKeyChecking=no -o ConnectTimeout=8 -T git@github.com)",
+      "Bash(brew install *)"
+    ]
+  }
+}
